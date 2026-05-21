@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Basics",
+    "category": "frontend",
+    "description": "HTML, CSS та JavaScript для початківців.",
+    "image": "Assets/img/Frontend%20Basics.png",
+    "price": 100,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "title": "UI Design",
+    "category": "design",
+    "description": "Принципи сучасного інтерфейсу та UX.",
+    "image": "Assets/img/UI%20Design.png",
+    "price": 120,
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Advanced",
+    "category": "frontend",
+    "description": "Поглиблені теми: async/await, fetch, API.",
+    "image": "Assets/img/JavaScript%20Advanced.png",
+    "price": 150,
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "title": "UX Research",
+    "category": "design",
+    "description": "Методи дослідження користувачів та тестування.",
+    "image": "Assets/img/UX%20Research.png",
+    "price": 110,
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "title": "Backend APIs",
+    "category": "technology",
+    "description": "Створення серверних API та робота з базами даних.",
+    "image": "img/backend.png",
+    "price": 140,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "title": "Product Management",
+    "category": "business",
+    "description": "Управління продуктом, roadmap та комунікації.",
+    "image": "img/product.png",
+    "price": 130,
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "title": "Mobile Design",
+    "category": "design",
+    "description": "Проєктування мобільних інтерфейсів для Android і iOS.",
+    "image": "img/mobile.png",
+    "price": 115,
+    "rating": 4.5
+  },
+  {
+    "id": 8,
+    "title": "Web Performance",
+    "category": "technology",
+    "description": "Оптимізація швидкості завантаження та роботи сайту.",
+    "image": "img/performance.png",
+    "price": 105,
+    "rating": 4.2
+  },
+  {
+    "id": 9,
+    "title": "Data Visualization",
+    "category": "business",
+    "description": "Візуалізація даних та робота з дашбордами.",
+    "image": "img/data.png",
+    "price": 125,
+    "rating": 4.7
+  },
+  {
+    "id": 10,
+    "title": "Accessibility",
+    "category": "frontend",
+    "description": "Створення доступного веб-контенту для всіх користувачів.",
+    "image": "img/accessibility.png",
+    "price": 95,
+    "rating": 4.6
+  }
+]

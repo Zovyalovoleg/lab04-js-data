@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог</title>
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+  <div class="page-content">
+    <header class="page-top">
+      <div>
+        <p class="eyebrow">Каталог курсів</p>
+        <h1>Оберіть свій онлайн-курс</h1>
+        <p class="subtitle">Пошук, фільтрація та сортування курсів для швидкого старту.</p>
+      </div>
+      <a class="button-secondary" href="favorites.html">Перейти в обране</a>
+    </header>
+
+    <section class="search-row">
+      <input type="text" id="search" placeholder="Пошук курсу...">
+      <select id="category">
+        <option value="all">Усі категорії</option>
+        <option value="frontend">Frontend</option>
+        <option value="design">Design</option>
+        <option value="technology">Technology</option>
+        <option value="business">Business</option>
+      </select>
+      <select id="sort">
+        <option value="title-asc">Назва ↑</option>
+        <option value="title-desc">Назва ↓</option>
+        <option value="rating-desc">Рейтинг ↓</option>
+      </select>
+    </section>
+
+    <section class="cards-grid" data-catalog></section>
+    <div class="load-more-row">
+      <button id="showMore" class="button-primary">Показати ще</button>
+    </div>
+  </div>
+  <script src="../js/favorites.js"></script>
+  <script src="../js/catalog.js"></script>
+</body>
+</html>
